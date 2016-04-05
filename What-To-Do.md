@@ -7,3 +7,4 @@ This is just a list of things I still have to do:
 4. Change the colors (if needed)
 5. Change the hr color on the header
 6. Find a better favicon (possibly)
+7. Make background pictures change
